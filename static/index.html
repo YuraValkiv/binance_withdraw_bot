@@ -1,0 +1,121 @@
+﻿<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Binance Withdraw Bot</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="bar">
+        <div>
+          <h1>Withdraw Bot</h1>
+          <span id="binanceSummary">Binance not set</span>
+        </div>
+        <div class="bar-actions">
+          <button id="binanceBtn" type="button">Set Binance</button>
+          <span id="runBadge" class="pill">Idle</span>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <section class="box addresses">
+          <div class="box-head">
+            <strong>Addresses</strong>
+            <label class="file-btn">
+              <input id="addressFile" type="file" accept=".txt,text/plain" />
+              TXT
+            </label>
+          </div>
+          <textarea id="addressPreview" spellcheck="false" placeholder="address1&#10;address2&#10;address3"></textarea>
+          <div class="footer-line">
+            <span id="addressBadge">0 loaded</span>
+            <button id="loadTextarea" type="button">Load text</button>
+          </div>
+        </section>
+
+        <section class="box controls">
+          <div class="box-head">
+            <strong>Run setup</strong>
+          </div>
+
+          <div class="compact-row">
+            <span class="label">Amount</span>
+            <input name="amount_min" value="110" inputmode="decimal" />
+            <span class="dash">to</span>
+            <input name="amount_max" value="130" inputmode="decimal" />
+            <span class="unit">$</span>
+          </div>
+
+          <div class="compact-row">
+            <span class="label">Delay</span>
+            <input name="delay_min" value="500" type="number" min="0" />
+            <span class="dash">to</span>
+            <input name="delay_max" value="2000" type="number" min="0" />
+            <select name="delay_unit">
+              <option value="seconds">sec</option>
+              <option value="minutes">min</option>
+            </select>
+          </div>
+
+          <div class="run-row">
+            <button id="startBtn" class="start" type="button">Start</button>
+            <button id="stopBtn" type="button">Stop</button>
+          </div>
+
+          <div class="progress">
+            <span id="processedText">0 / 0</span>
+            <div><i id="progressBar"></i></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="box log-box">
+        <div class="box-head">
+          <strong>Log</strong>
+          <span id="liveWarning">Live mode</span>
+        </div>
+        <pre id="logBox"></pre>
+      </section>
+    </main>
+
+    <div id="modalShade" class="modal-shade" hidden>
+      <section class="modal">
+        <header>
+          <h2>Binance</h2>
+          <button id="closeModal" type="button">×</button>
+        </header>
+        <form id="binanceForm">
+          <label>
+            API Key
+            <input name="api_key" autocomplete="off" placeholder="key" />
+          </label>
+          <label>
+            API Secret
+            <input name="api_secret" autocomplete="off" type="password" placeholder="secret" />
+          </label>
+          <div class="modal-row">
+            <label>
+              Coin
+              <input name="coin" value="USDT" />
+            </label>
+            <label>
+              Network
+              <select name="network">
+                <option value="BSC">BSC · BNB Smart Chain (BEP20)</option>
+              </select>
+            </label>
+          </div>
+          <footer>
+            <button id="saveBinance" class="start" type="submit">Save</button>
+          </footer>
+        </form>
+      </section>
+    </div>
+
+    <script>window.APP_TOKEN = "__APP_TOKEN__";</script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+

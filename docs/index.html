@@ -1,0 +1,97 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Binance Withdraw Bot for Windows</title>
+    <meta name="description" content="A compact Windows desktop app for queued Binance withdrawals from a TXT address list." />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #070b12;
+        --panel: #101722;
+        --panel-2: #151f2d;
+        --text: #edf5ff;
+        --muted: #8fa1b8;
+        --line: #263449;
+        --green: #1ed38a;
+        --yellow: #f0b90b;
+        --red: #ff5c76;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: radial-gradient(circle at top left, rgba(30, 211, 138, .18), transparent 28rem), radial-gradient(circle at top right, rgba(240, 185, 11, .14), transparent 26rem), var(--bg);
+        color: var(--text);
+      }
+      a { color: inherit; }
+      .wrap { width: min(1100px, calc(100% - 32px)); margin: 0 auto; }
+      header { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; color: var(--muted); }
+      .brand { display: flex; gap: 10px; align-items: center; font-weight: 800; color: var(--text); }
+      .logo { width: 30px; height: 30px; border-radius: 9px; background: linear-gradient(135deg, var(--yellow), var(--green)); box-shadow: 0 0 28px rgba(30, 211, 138, .22); }
+      .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 28px; align-items: center; padding: 58px 0 34px; }
+      h1 { margin: 0; font-size: clamp(42px, 7vw, 76px); line-height: .95; letter-spacing: -0.06em; }
+      .lead { color: var(--muted); font-size: 19px; line-height: 1.65; max-width: 680px; }
+      .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+      .btn { display: inline-flex; align-items: center; justify-content: center; padding: 13px 18px; border-radius: 13px; text-decoration: none; font-weight: 800; border: 1px solid var(--line); background: var(--panel); }
+      .btn.primary { background: linear-gradient(135deg, var(--green), #6af0b6); color: #06110c; border-color: transparent; }
+      .card { background: linear-gradient(180deg, rgba(21,31,45,.96), rgba(10,15,23,.96)); border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 24px 90px rgba(0,0,0,.35); overflow: hidden; }
+      .app-shot { padding: 18px; }
+      .fake-window { border: 1px solid #2b3a52; border-radius: 16px; overflow: hidden; background: #090d13; }
+      .bar { display: flex; gap: 7px; padding: 12px; border-bottom: 1px solid #202c3d; }
+      .dot { width: 10px; height: 10px; border-radius: 50%; background: #415169; }
+      .screen { padding: 18px; display: grid; grid-template-columns: 1fr .75fr; gap: 12px; min-height: 290px; }
+      .box { border: 1px solid #253247; border-radius: 12px; padding: 14px; background: #10151d; }
+      .box h3 { margin: 0 0 14px; font-size: 14px; color: var(--text); }
+      .line { height: 10px; background: #253147; border-radius: 999px; margin: 10px 0; }
+      .line.short { width: 62%; }
+      .pill { display: inline-flex; padding: 7px 10px; border-radius: 999px; background: rgba(30,211,138,.14); color: #7ef0bd; font-size: 12px; font-weight: 800; }
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 34px 0; }
+      .feature { padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: rgba(16,23,34,.72); }
+      .feature strong { display: block; margin-bottom: 8px; }
+      .feature p { margin: 0; color: var(--muted); line-height: 1.55; }
+      .warning { margin: 22px 0 54px; padding: 18px 20px; border: 1px solid rgba(255,92,118,.35); border-radius: 18px; background: rgba(255,92,118,.08); color: #ffd6dd; }
+      footer { border-top: 1px solid var(--line); padding: 24px 0 36px; color: var(--muted); font-size: 14px; }
+      @media (max-width: 820px) { .hero, .grid { grid-template-columns: 1fr; } .screen { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <header class="wrap">
+      <div class="brand"><span class="logo"></span> Binance Withdraw Bot</div>
+      <nav><a href="../README.md">README</a></nav>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <h1>Queued Binance withdrawals, without the messy copy-paste.</h1>
+          <p class="lead">A compact Windows desktop app that reads recipient addresses from a TXT file, checks Binance-supported networks, and sends withdrawals in a controlled queue with delays.</p>
+          <div class="actions">
+            <a class="btn primary" href="download/BinanceWithdrawBot.exe" download>Download for Windows</a>
+            <a class="btn" href="https://github.com/">View source on GitHub</a>
+          </div>
+        </div>
+        <div class="card app-shot" aria-label="Application preview">
+          <div class="fake-window">
+            <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+            <div class="screen">
+              <div class="box"><h3>Addresses</h3><div class="line"></div><div class="line"></div><div class="line short"></div></div>
+              <div class="box"><h3>Run setup</h3><span class="pill">Network dropdown</span><div class="line"></div><div class="line"></div><span class="pill">Live warning</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="feature"><strong>TXT address queue</strong><p>Paste or load addresses line by line. The app processes them in order with your chosen delay.</p></article>
+        <article class="feature"><strong>Binance network picker</strong><p>Networks are loaded from Binance coin config to reduce dangerous manual typos.</p></article>
+        <article class="feature"><strong>Local credential storage</strong><p>API settings are saved locally with Windows DPAPI encryption for the current user.</p></article>
+      </section>
+
+      <div class="warning"><strong>Important:</strong> this app can perform real crypto withdrawals. Use a dedicated API key, IP whitelist, withdrawal address whitelist, and test with a tiny amount first.</div>
+    </main>
+
+    <footer class="wrap">Open source Windows utility. No hosted backend, no cloud credential storage.</footer>
+  </body>
+</html>

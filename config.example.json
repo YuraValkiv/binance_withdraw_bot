@@ -1,0 +1,14 @@
+{
+  "api_key": "",
+  "api_secret": "",
+  "coin": "USDT",
+  "network": "BSC",
+  "amount_min": "110",
+  "amount_max": "130",
+  "amount_decimals": 2,
+  "delay_min": 500,
+  "delay_max": 2000,
+  "delay_unit": "seconds",
+  "address_mode": "sequential",
+  "dry_run": false
+}

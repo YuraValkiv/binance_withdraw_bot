@@ -1,0 +1,17 @@
+﻿# Local config and build noise
+config.json
+*.log
+__pycache__/
+*.pyc
+build/
+dist/*.rar
+_vendor/
+*.spec.bak
+
+# Keep packaged Windows build in repo
+!dist/
+!dist/BinanceWithdrawBot.exe
+!dist/CHECKSUMS.txt
+!docs/download/BinanceWithdrawBot.exe
+!docs/download/CHECKSUMS.txt
+
