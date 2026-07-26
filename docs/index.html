@@ -51,9 +51,11 @@
       .feature { padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: rgba(16,23,34,.72); }
       .feature strong { display: block; margin-bottom: 8px; }
       .feature p { margin: 0; color: var(--muted); line-height: 1.55; }
+      .download-panel { display: flex; justify-content: space-between; gap: 18px; align-items: center; margin: 20px 0 8px; padding: 20px; border: 1px solid rgba(30,211,138,.35); border-radius: 20px; background: rgba(30,211,138,.08); }
+      .download-panel p { margin: 6px 0 0; color: var(--muted); }
       .warning { margin: 22px 0 54px; padding: 18px 20px; border: 1px solid rgba(255,92,118,.35); border-radius: 18px; background: rgba(255,92,118,.08); color: #ffd6dd; }
       footer { border-top: 1px solid var(--line); padding: 24px 0 36px; color: var(--muted); font-size: 14px; }
-      @media (max-width: 820px) { .hero, .grid { grid-template-columns: 1fr; } .screen { grid-template-columns: 1fr; } }
+      @media (max-width: 820px) { .hero, .grid { grid-template-columns: 1fr; } .screen { grid-template-columns: 1fr; } .download-panel { align-items: stretch; flex-direction: column; } }
     </style>
   </head>
   <body>
@@ -68,8 +70,8 @@
           <h1>Queued Binance withdrawals, without the messy copy-paste.</h1>
           <p class="lead">A compact Windows desktop app that reads recipient addresses from a TXT file, checks Binance-supported networks, and sends withdrawals in a controlled queue with delays.</p>
           <div class="actions">
-            <a class="btn primary" href="download/BinanceWithdrawBot.exe" download>Download for Windows</a>
-            <a class="btn" href="https://github.com/">View source on GitHub</a>
+            <a class="btn primary" href="download/BinanceWithdrawBot.exe" download>⬇ Download EXE for Windows</a>
+            <a class="btn" href="https://github.com/YuraValkiv/binance_withdraw_bot">View source on GitHub</a>
           </div>
         </div>
         <div class="card app-shot" aria-label="Application preview">
@@ -83,6 +85,14 @@
         </div>
       </section>
 
+
+      <section class="download-panel">
+        <div>
+          <strong>Direct download</strong>
+          <p>Click once to download the latest packaged Windows executable.</p>
+        </div>
+        <a class="btn primary" href="download/BinanceWithdrawBot.exe" download>Download BinanceWithdrawBot.exe</a>
+      </section>
       <section class="grid">
         <article class="feature"><strong>TXT address queue</strong><p>Paste or load addresses line by line. The app processes them in order with your chosen delay.</p></article>
         <article class="feature"><strong>Binance network picker</strong><p>Networks are loaded from Binance coin config to reduce dangerous manual typos.</p></article>
@@ -95,3 +105,4 @@
     <footer class="wrap">Open source Windows utility. No hosted backend, no cloud credential storage.</footer>
   </body>
 </html>
+

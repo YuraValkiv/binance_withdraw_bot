@@ -6,8 +6,13 @@ A small Windows desktop app for controlled Binance withdrawals from a plain `.tx
 
 ## Download
 
-- Windows executable: [`dist/BinanceWithdrawBot.exe`](dist/BinanceWithdrawBot.exe)
-- Public landing page source: [`docs/index.html`](docs/index.html)
+### 👉 [Download BinanceWithdrawBot.exe for Windows](https://github.com/YuraValkiv/binance_withdraw_bot/raw/main/dist/BinanceWithdrawBot.exe)
+
+Alternative links:
+
+- Repository file: [`dist/BinanceWithdrawBot.exe`](dist/BinanceWithdrawBot.exe)
+- Landing page source: [`docs/index.html`](docs/index.html)
+- SHA256 checksum: [`dist/CHECKSUMS.txt`](dist/CHECKSUMS.txt)
 
 ## What it does
 
@@ -62,3 +67,4 @@ The packaged file is created at `dist/BinanceWithdrawBot.exe`.
 ## Security
 
 See [`SECURITY.md`](SECURITY.md) before sharing the app with other people.
+
