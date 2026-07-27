@@ -9,4 +9,5 @@ Initial public release.
 - Binance network dropdown loaded from supported coin/network configuration.
 - Local Windows DPAPI encrypted settings.
 - Localhost POST app-token protection.
-- Security notes and checksum included.
+- Security notes included.
+

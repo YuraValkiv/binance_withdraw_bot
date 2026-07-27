@@ -25,9 +25,9 @@ This project automates real Binance withdrawals. Treat it like financial softwar
 - Enable IP whitelist on Binance API settings.
 - Use withdrawal address whitelist where possible.
 - Keep only the minimum required permissions enabled.
-- Test with a tiny amount first.
 - Delete the API key after the job is finished.
 
 ## Reporting issues
 
 Do not post real API keys, secrets, addresses, or private logs in public issues.
+

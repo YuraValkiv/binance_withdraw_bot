@@ -16,7 +16,6 @@ Alternative links:
 
 - Repository file: [`dist/BinanceWithdrawBot.exe`](dist/BinanceWithdrawBot.exe)
 - Landing page source: [`docs/index.html`](docs/index.html)
-- SHA256 checksum: [`dist/CHECKSUMS.txt`](dist/CHECKSUMS.txt)
 
 ## What it does
 
@@ -71,5 +70,4 @@ The packaged file is created at `dist/BinanceWithdrawBot.exe`.
 ## Security
 
 See [`SECURITY.md`](SECURITY.md) before sharing the app with other people.
-
 
